@@ -1,0 +1,4 @@
+<launch>
+  <node name="miro_audio_node" pkg="miro_audio_node" type="miro_audio_node.py" output="screen">
+  </node>
+</launch>
