@@ -1,4 +1,4 @@
-# GAIL MiRo Audio Node
+# MiRo-E Robot Audio Playback ROS Node
 
 ROS node for playing back audio on MiRo's internal speaker.
 
